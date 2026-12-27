@@ -1,7 +1,7 @@
 - <h1 align="center">Muhammad Ahsan</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Aspiring+Backend+Developer;Learning+C+and+Python;Building+Things+That+Matter" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hi+myself+MUHAMMAD+AHSAN;Computer+Science+Student;Aspiring+Backend+Developer;Learning+C+and+Python;Building+Things+That+Matter" />
 </p>
 
 **An Aspiring Software Engineer || Backend Engineering Enthusiast || Future Big Tech Engineer
