@@ -15,10 +15,10 @@ Email Me 👉 ✉️ **[ahsanmuh1214@gmail.com]** For Collaboration, Projects, o
 - 📫 **How to reach me:** [ahsanmuh1214@gmail.com]
 - 🎯 **My ambition:** To become a world-class Software Engineer and earn opportunities at Google, Microsoft, Amazon, Meta, and other leading tech companies.
 - ⚡ **Fun fact:** Dreaming Big, Learning Deep, and Building One Step at a Time! 🚀
-- <h1 align="center">Muhammad Ahsan</h1>
+<!-- - <h1 align="center">Muhammad Ahsan</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Aspiring+Backend+Developer;Learning+C+and+Python;Building+Things+That+Matter" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Aspiring+Backend+Developer;Learning+C+and+Python;Building+Things+That+Matter" /> -->
 </p>
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
